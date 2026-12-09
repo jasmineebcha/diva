@@ -1,0 +1,794 @@
+[
+  {
+    "question_id": 1,
+    "dimension_id": 1,
+    "title": "Keyboard navigation and interaction",
+    "question_text": "Can users complete the entire digital service process using only a keyboard?",
+    "guidance": "Consider menus, forms, pop-ups and submission.",
+    "suggested_evidence": "Manual keyboard testing and navigation demonstrations.",
+    "scoring_criteria": {
+      "Implemented": "All required interactions support keyboard use with visible focus and logical navigation.",
+      "Partially implemented": "Some interactions present keyboard barriers.",
+      "Not implemented": "Users cannot complete the service without a pointing device."
+    },
+    "not_applicable_guidance": "Generally applicable; justify any genuine exclusion from scope.",
+    "recommendation_rationale": "This practice helps reduce barriers related to keyboard navigation and interaction.",
+    "recommendations": {
+      "Not implemented": "Establish keyboard-accessible interactions.",
+      "Partially implemented": "Resolve remaining keyboard barriers.",
+      "Unknown": "Conduct end-to-end keyboard testing."
+    },
+    "source_reference": "WCAG 2.2: 2.1.1, 2.1.2, 2.4.3, 2.4.7, 2.4.11",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 2,
+    "dimension_id": 1,
+    "title": "Assistive technology compatibility",
+    "question_text": "Can users access information and complete the service using assistive technologies such as screen readers?",
+    "guidance": "Consider controls, instructions, navigation and notifications.",
+    "suggested_evidence": "Screen reader testing and user feedback.",
+    "scoring_criteria": {
+      "Implemented": "Essential information and interactions are accessible with evaluated assistive technologies.",
+      "Partially implemented": "Some content or interactions remain inaccessible.",
+      "Not implemented": "Essential functionality is substantially inaccessible."
+    },
+    "not_applicable_guidance": "Generally applicable; justify any genuine exclusion from scope.",
+    "recommendation_rationale": "This practice helps reduce barriers related to assistive technology compatibility.",
+    "recommendations": {
+      "Not implemented": "Implement assistive technology support.",
+      "Partially implemented": "Correct incompatible content and controls.",
+      "Unknown": "Evaluate the service using assistive technologies."
+    },
+    "source_reference": "WCAG 2.2: 1.1.1, 1.3.1, 4.1.2, 4.1.3",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 3,
+    "dimension_id": 1,
+    "title": "Visual and sensory accessibility",
+    "question_text": "Can users perceive essential service information without relying on a particular sensory ability or visual presentation?",
+    "guidance": "Consider contrast, enlargement, alternative descriptions and captions.",
+    "suggested_evidence": "Contrast tests, enlargement tests and caption samples.",
+    "scoring_criteria": {
+      "Implemented": "Essential information has accessible formats and remains usable with display adjustments.",
+      "Partially implemented": "Accessible formats or adjustments are inconsistent.",
+      "Not implemented": "Essential information lacks suitable sensory alternatives."
+    },
+    "not_applicable_guidance": "Generally applicable; justify any genuine exclusion from scope.",
+    "recommendation_rationale": "This practice helps reduce barriers related to visual and sensory accessibility.",
+    "recommendations": {
+      "Not implemented": "Provide accessible formats and alternatives.",
+      "Partially implemented": "Address presentation inconsistencies.",
+      "Unknown": "Evaluate content across sensory and display needs."
+    },
+    "source_reference": "WCAG 2.2: 1.1, 1.2, 1.4.1, 1.4.3, 1.4.4, 1.4.10",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 4,
+    "dimension_id": 1,
+    "title": "Cognitive accessibility",
+    "question_text": "Does the digital service accommodate users with different cognitive, learning and information-processing needs?",
+    "guidance": "Consider predictable structure, manageable steps and memory demands.",
+    "suggested_evidence": "Journey maps, usability tests and user feedback.",
+    "scoring_criteria": {
+      "Implemented": "Navigation is predictable, instructions clear and unnecessary memory demands minimized.",
+      "Partially implemented": "Some practices exist but confusing interactions remain.",
+      "Not implemented": "Substantial cognitive demands lack accommodations."
+    },
+    "not_applicable_guidance": "Generally applicable; justify any genuine exclusion from scope.",
+    "recommendation_rationale": "This practice helps reduce barriers related to cognitive accessibility.",
+    "recommendations": {
+      "Not implemented": "Redesign cognitively demanding interactions.",
+      "Partially implemented": "Simplify confusing steps.",
+      "Unknown": "Evaluate cognitive accessibility with relevant users."
+    },
+    "source_reference": "WCAG 2.2: 3.2.3, 3.2.4, 3.3.2, 3.3.7",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 5,
+    "dimension_id": 1,
+    "title": "Time flexibility and error recovery",
+    "question_text": "Can users complete the service at a pace that accommodates their needs and recover from mistakes without unnecessary barriers?",
+    "guidance": "Consider timeouts, error correction and progress loss.",
+    "suggested_evidence": "Timeout settings, error messages and recovery tests.",
+    "scoring_criteria": {
+      "Implemented": "Adequate time, correction and recovery are available.",
+      "Partially implemented": "Some flexibility exists but avoidable barriers remain.",
+      "Not implemented": "Restrictive timing or inadequate recovery substantially obstructs completion."
+    },
+    "not_applicable_guidance": "Generally applicable; justify any genuine exclusion from scope.",
+    "recommendation_rationale": "This practice helps reduce barriers related to time flexibility and error recovery.",
+    "recommendations": {
+      "Not implemented": "Introduce flexible timing and error recovery.",
+      "Partially implemented": "Improve progress preservation and recovery.",
+      "Unknown": "Test interruptions, time limits and errors."
+    },
+    "source_reference": "WCAG 2.2: 2.2.1, 2.2.6, 3.3.1, 3.3.3",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 6,
+    "dimension_id": 1,
+    "title": "Accessible authentication and verification",
+    "question_text": "Can users complete required authentication or verification processes without encountering disability-related barriers?",
+    "guidance": "Consider passwords, CAPTCHA, codes and identity checks.",
+    "suggested_evidence": "Authentication workflows and accessibility tests.",
+    "scoring_criteria": {
+      "Implemented": "Required steps have accessible methods or equivalent alternatives.",
+      "Partially implemented": "Alternatives have limited availability or usability.",
+      "Not implemented": "Required verification creates disability-related barriers without alternatives."
+    },
+    "not_applicable_guidance": "No authentication or verification is required.",
+    "recommendation_rationale": "This practice helps reduce barriers related to accessible authentication and verification.",
+    "recommendations": {
+      "Not implemented": "Introduce accessible authentication alternatives.",
+      "Partially implemented": "Improve verification options.",
+      "Unknown": "Evaluate authentication accessibility."
+    },
+    "source_reference": "WCAG 2.2: 1.1.1, 3.3.8",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 7,
+    "dimension_id": 2,
+    "title": "Device compatibility and availability",
+    "question_text": "Can users complete the digital service using commonly available devices without requiring specialized or expensive equipment?",
+    "guidance": "Consider phones, tablets, older computers, printers and scanners.",
+    "suggested_evidence": "Device tests and technical requirements.",
+    "scoring_criteria": {
+      "Implemented": "Common devices suffice without unnecessary equipment.",
+      "Partially implemented": "Some functions require additional or newer equipment.",
+      "Not implemented": "Specific or expensive equipment is required without alternatives."
+    },
+    "not_applicable_guidance": "Generally applicable; justify any genuine exclusion from scope.",
+    "recommendation_rationale": "This practice helps reduce barriers related to device compatibility and availability.",
+    "recommendations": {
+      "Not implemented": "Remove unnecessary equipment requirements.",
+      "Partially implemented": "Resolve device compatibility barriers.",
+      "Unknown": "Evaluate the service across devices."
+    },
+    "source_reference": "ITU UMC; WCAG 2.2: 1.4.10",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 8,
+    "dimension_id": 2,
+    "title": "Connectivity and data consumption",
+    "question_text": "Can users access and complete the digital service with limited, slow or unreliable internet connectivity?",
+    "guidance": "Consider page sizes, video, downloads and interruptions.",
+    "suggested_evidence": "Network tests and data consumption measurements.",
+    "scoring_criteria": {
+      "Implemented": "Essential functions work under reasonable low-bandwidth conditions or have alternatives.",
+      "Partially implemented": "Some functions require substantial bandwidth or uninterrupted access.",
+      "Not implemented": "Fast reliable internet is required without alternatives."
+    },
+    "not_applicable_guidance": "The service is fully offline.",
+    "recommendation_rationale": "This practice helps reduce barriers related to connectivity and data consumption.",
+    "recommendations": {
+      "Not implemented": "Introduce low-bandwidth options.",
+      "Partially implemented": "Reduce connectivity demands.",
+      "Unknown": "Test limited and unstable connectivity."
+    },
+    "source_reference": "ITU UMC; ITU Facts and Figures 2024",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 9,
+    "dimension_id": 2,
+    "title": "Financial barriers to participation",
+    "question_text": "Can users access the digital service without incurring unnecessary technology-related costs?",
+    "guidance": "Consider data, software, verification fees and equipment, separate from service fees.",
+    "suggested_evidence": "Fee schedules and software requirements.",
+    "scoring_criteria": {
+      "Implemented": "Technology costs are minimized with reasonable alternatives.",
+      "Partially implemented": "Avoidable expenses remain.",
+      "Not implemented": "Substantial unnecessary costs lack alternatives."
+    },
+    "not_applicable_guidance": "Generally applicable; justify any genuine exclusion from scope.",
+    "recommendation_rationale": "This practice helps reduce barriers related to financial barriers to participation.",
+    "recommendations": {
+      "Not implemented": "Remove avoidable costs or provide alternatives.",
+      "Partially implemented": "Reduce remaining financial barriers.",
+      "Unknown": "Investigate participation costs."
+    },
+    "source_reference": "ITU UMC; ITU Facts and Figures 2024",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 10,
+    "dimension_id": 2,
+    "title": "Shared and temporary device access",
+    "question_text": "Can users complete the digital service without needing continuous or exclusive access to a personal device?",
+    "guidance": "Consider borrowed devices, public computers and device-specific verification.",
+    "suggested_evidence": "Device requirements and shared-device tests.",
+    "scoring_criteria": {
+      "Implemented": "Shared or temporary devices suffice.",
+      "Partially implemented": "Some stages require repeated access to personal technology.",
+      "Not implemented": "Exclusive or continuous personal access is required without alternatives."
+    },
+    "not_applicable_guidance": "Generally applicable; justify any genuine exclusion from scope.",
+    "recommendation_rationale": "This practice helps reduce barriers related to shared and temporary device access.",
+    "recommendations": {
+      "Not implemented": "Introduce pathways without personal device ownership.",
+      "Partially implemented": "Reduce dependence on specific devices.",
+      "Unknown": "Evaluate shared-device access."
+    },
+    "source_reference": "ITU UMC",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 11,
+    "dimension_id": 2,
+    "title": "Digital prerequisites and third-party dependencies",
+    "question_text": "Can users access the service without unnecessary dependence on third-party digital accounts or technologies?",
+    "guidance": "Consider email, phone numbers, social accounts and digital wallets.",
+    "suggested_evidence": "Account workflows and integration documentation.",
+    "scoring_criteria": {
+      "Implemented": "Prerequisites are necessary and reasonable alternatives exist where needed.",
+      "Partially implemented": "Unnecessary dependencies remain despite some alternatives.",
+      "Not implemented": "Required external accounts exclude users without alternatives."
+    },
+    "not_applicable_guidance": "Generally applicable; justify any genuine exclusion from scope.",
+    "recommendation_rationale": "This practice helps reduce barriers related to digital prerequisites and third-party dependencies.",
+    "recommendations": {
+      "Not implemented": "Remove unnecessary requirements or introduce alternatives.",
+      "Partially implemented": "Review remaining dependencies.",
+      "Unknown": "Identify external digital prerequisites."
+    },
+    "source_reference": "OECD Digital Government Policy Framework",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 12,
+    "dimension_id": 2,
+    "title": "Access to enabling resources",
+    "question_text": "Does the organization help users overcome barriers related to device availability, connectivity or technology-related costs?",
+    "guidance": "Consider lending, partnerships and referrals proportionate to needs.",
+    "suggested_evidence": "Referral information and needs assessments.",
+    "scoring_criteria": {
+      "Implemented": "Relevant barriers are identified and appropriate resources facilitated.",
+      "Partially implemented": "Resources have limited visibility or suitability.",
+      "Not implemented": "Known material barriers lack meaningful assistance."
+    },
+    "not_applicable_guidance": "Credible evidence establishes relevant material barriers are absent.",
+    "recommendation_rationale": "This practice helps reduce barriers related to access to enabling resources.",
+    "recommendations": {
+      "Not implemented": "Establish access support or referral pathways.",
+      "Partially implemented": "Improve existing resources.",
+      "Unknown": "Investigate material access needs."
+    },
+    "source_reference": "ITU UMC; OECD Digital Government Policy Framework",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 13,
+    "dimension_id": 3,
+    "title": "Assumed digital skills",
+    "question_text": "Can users complete the digital service without being expected to possess advanced or specialized digital skills?",
+    "guidance": "Consider file conversion, uploads and unfamiliar software.",
+    "suggested_evidence": "Task requirements and usability tests.",
+    "scoring_criteria": {
+      "Implemented": "Skill demands are proportionate with guidance or alternatives.",
+      "Partially implemented": "Some tasks require skills users may lack.",
+      "Not implemented": "Specialized skills are required without adequate support."
+    },
+    "not_applicable_guidance": "Generally applicable; justify any genuine exclusion from scope.",
+    "recommendation_rationale": "This practice helps reduce barriers related to assumed digital skills.",
+    "recommendations": {
+      "Not implemented": "Reduce unnecessary skill requirements.",
+      "Partially implemented": "Simplify demanding tasks.",
+      "Unknown": "Evaluate required digital skills."
+    },
+    "source_reference": "DigComp 2.2; ITU UMC",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 14,
+    "dimension_id": 3,
+    "title": "Clarity of procedural instructions",
+    "question_text": "Does the organization provide clear and practical instructions that help users understand how to complete the digital service?",
+    "guidance": "Consider preparation, terminology and unfamiliar procedures.",
+    "suggested_evidence": "Instructions, checklists and help pages.",
+    "scoring_criteria": {
+      "Implemented": "Instructions are easy to locate, clear and sufficient.",
+      "Partially implemented": "Instructions have missing steps or unexplained terms.",
+      "Not implemented": "Instructions are absent or inadequate."
+    },
+    "not_applicable_guidance": "Generally applicable; justify any genuine exclusion from scope.",
+    "recommendation_rationale": "This practice helps reduce barriers related to clarity of procedural instructions.",
+    "recommendations": {
+      "Not implemented": "Develop clear step-by-step instructions.",
+      "Partially implemented": "Address missing instructions.",
+      "Unknown": "Review guidance with users."
+    },
+    "source_reference": "DigComp 2.2; WCAG 2.2: 3.3.2",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 15,
+    "dimension_id": 3,
+    "title": "Accessible human assistance",
+    "question_text": "Can users obtain human assistance without having to overcome the same digital barriers that prevent them from completing the service independently?",
+    "guidance": "Consider phone, in-person support and chatbot escalation.",
+    "suggested_evidence": "Contact information and support procedures.",
+    "scoring_criteria": {
+      "Implemented": "Human help is clearly communicated through suitable channels.",
+      "Partially implemented": "Help exists but has avoidable barriers.",
+      "Not implemented": "Meaningful help requires overcoming the original barrier."
+    },
+    "not_applicable_guidance": "Generally applicable; justify any genuine exclusion from scope.",
+    "recommendation_rationale": "This practice helps reduce barriers related to accessible human assistance.",
+    "recommendations": {
+      "Not implemented": "Establish accessible human support.",
+      "Partially implemented": "Remove barriers to existing assistance.",
+      "Unknown": "Investigate how users obtain help."
+    },
+    "source_reference": "OECD Digital Government Policy Framework; WCAG 2.2: 3.2.6",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 16,
+    "dimension_id": 3,
+    "title": "Supported and assisted digital participation",
+    "question_text": "Does the organization provide appropriate assistance for users who cannot complete digital tasks independently?",
+    "guidance": "Consider guided registration and autonomy.",
+    "suggested_evidence": "Assisted registration procedures and partnerships.",
+    "scoring_criteria": {
+      "Implemented": "Appropriate assistance preserves user control.",
+      "Partially implemented": "Assistance is inconsistent or informal.",
+      "Not implemented": "Users must arrange their own assistance or are excluded."
+    },
+    "not_applicable_guidance": "Credible evidence establishes assisted participation is unnecessary.",
+    "recommendation_rationale": "This practice helps reduce barriers related to supported and assisted digital participation.",
+    "recommendations": {
+      "Not implemented": "Establish assisted participation pathways.",
+      "Partially implemented": "Improve assistance availability.",
+      "Unknown": "Evaluate assisted service options."
+    },
+    "source_reference": "OECD Digital Government Policy Framework; DigComp 2.2",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 17,
+    "dimension_id": 3,
+    "title": "Digital confidence and safe participation",
+    "question_text": "Does the organization help users make informed decisions when completing unfamiliar or potentially risky digital tasks?",
+    "guidance": "Consider legitimate communications, suspicious requests and unfamiliar prompts.",
+    "suggested_evidence": "Safety notices and verification instructions.",
+    "scoring_criteria": {
+      "Implemented": "Practical guidance supports informed decisions.",
+      "Partially implemented": "Important interactions remain unexplained.",
+      "Not implemented": "Risky or confusing interactions lack guidance."
+    },
+    "not_applicable_guidance": "No unfamiliar or potentially risky digital interactions occur.",
+    "recommendation_rationale": "This practice helps reduce barriers related to digital confidence and safe participation.",
+    "recommendations": {
+      "Not implemented": "Provide practical safety guidance.",
+      "Partially implemented": "Address safety guidance gaps.",
+      "Unknown": "Investigate uncertainty and safety risks."
+    },
+    "source_reference": "DigComp 2.2: Safety",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 18,
+    "dimension_id": 3,
+    "title": "Digital skills development and capacity building",
+    "question_text": "Does the organization provide or facilitate opportunities for users to develop the digital skills needed to access its services?",
+    "guidance": "Consider tutorials, workshops and referrals proportionate to needs.",
+    "suggested_evidence": "Training materials and needs assessments.",
+    "scoring_criteria": {
+      "Implemented": "Relevant learning resources respond to identified needs.",
+      "Partially implemented": "Resources are insufficient or hard to locate.",
+      "Not implemented": "Known skills barriers lack learning resources or referrals."
+    },
+    "not_applicable_guidance": "Credible evidence establishes additional skills development is unnecessary.",
+    "recommendation_rationale": "This practice helps reduce barriers related to digital skills development and capacity building.",
+    "recommendations": {
+      "Not implemented": "Develop resources or referral pathways.",
+      "Partially implemented": "Improve existing learning resources.",
+      "Unknown": "Assess skills needs and learning opportunities."
+    },
+    "source_reference": "DigComp 2.2; ITU UMC",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 19,
+    "dimension_id": 4,
+    "title": "Alternative service pathways",
+    "question_text": "Does the organization provide alternative service pathways for individuals who cannot use its primary digital service?",
+    "guidance": "Consider telephone, paper and in-person options.",
+    "suggested_evidence": "Registration instructions and alternative procedures.",
+    "scoring_criteria": {
+      "Implemented": "Appropriate alternatives are available and clearly communicated.",
+      "Partially implemented": "Alternatives have limited visibility or availability.",
+      "Not implemented": "Digital participation is mandatory without reasonable alternatives."
+    },
+    "not_applicable_guidance": "Generally applicable; justify any genuine exclusion from scope.",
+    "recommendation_rationale": "This practice helps reduce barriers related to alternative service pathways.",
+    "recommendations": {
+      "Not implemented": "Establish accessible alternative pathways.",
+      "Partially implemented": "Improve visibility and availability of alternatives.",
+      "Unknown": "Identify and evaluate available pathways."
+    },
+    "source_reference": "OECD Digital Government Policy Framework; CRPD Article 9",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 20,
+    "dimension_id": 4,
+    "title": "Equitable access across service channels",
+    "question_text": "Do alternative service pathways provide equitable access to the same services and opportunities as the primary digital pathway?",
+    "guidance": "Compare eligibility, costs, delays and service quality.",
+    "suggested_evidence": "Fee schedules and processing timelines.",
+    "scoring_criteria": {
+      "Implemented": "Alternatives provide comparable access without unjustified disadvantages.",
+      "Partially implemented": "Alternative users experience disadvantages.",
+      "Not implemented": "Needed alternatives are absent or substantially inequitable."
+    },
+    "not_applicable_guidance": "Credible evidence establishes alternatives are unnecessary; absence of a needed alternative is not a justification.",
+    "recommendation_rationale": "This practice helps reduce barriers related to equitable access across service channels.",
+    "recommendations": {
+      "Not implemented": "Establish equitable access across channels.",
+      "Partially implemented": "Address disparities across channels.",
+      "Unknown": "Compare requirements and outcomes."
+    },
+    "source_reference": "CRPD Article 5; OECD Digital Government Policy Framework",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 21,
+    "dimension_id": 4,
+    "title": "Language and communication inclusion",
+    "question_text": "Does the organization accommodate the language and communication needs of its intended service users?",
+    "guidance": "Consider translation, interpretation and actual community needs.",
+    "suggested_evidence": "Translated materials and needs assessments.",
+    "scoring_criteria": {
+      "Implemented": "Support meets identified needs throughout essential interactions.",
+      "Partially implemented": "Important language support gaps remain.",
+      "Not implemented": "Known language barriers prevent participation."
+    },
+    "not_applicable_guidance": "Generally applicable; justify any genuine exclusion from scope.",
+    "recommendation_rationale": "This practice helps reduce barriers related to language and communication inclusion.",
+    "recommendations": {
+      "Not implemented": "Establish language support based on needs.",
+      "Partially implemented": "Address communication support gaps.",
+      "Unknown": "Investigate language and communication needs."
+    },
+    "source_reference": "CRPD Article 21; UNESCO Multilingualism Recommendation 2003",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 22,
+    "dimension_id": 4,
+    "title": "Accommodations and individualized support",
+    "question_text": "Can users request and receive appropriate accommodations without unnecessary administrative or digital barriers?",
+    "guidance": "Consider request channels, disclosure and timeliness.",
+    "suggested_evidence": "Accommodation procedures and anonymized examples.",
+    "scoring_criteria": {
+      "Implemented": "Requests are accessible, timely and proportionate.",
+      "Partially implemented": "Avoidable delays or administrative barriers remain.",
+      "Not implemented": "Appropriate accommodations are unavailable or substantially obstructed."
+    },
+    "not_applicable_guidance": "Generally applicable; justify any genuine exclusion from scope.",
+    "recommendation_rationale": "This practice helps reduce barriers related to accommodations and individualized support.",
+    "recommendations": {
+      "Not implemented": "Establish accessible accommodation procedures.",
+      "Partially implemented": "Reduce administrative barriers.",
+      "Unknown": "Evaluate accommodation request processes."
+    },
+    "source_reference": "CRPD Articles 2, 5, 9",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 23,
+    "dimension_id": 4,
+    "title": "Cultural inclusion and representation",
+    "question_text": "Does the organization design its digital services in ways that respect the cultural identities and diverse lived experiences of its intended users?",
+    "guidance": "Consider names, identity fields, family structures and cultural assumptions.",
+    "suggested_evidence": "Form fields and community feedback.",
+    "scoring_criteria": {
+      "Implemented": "Design reflects relevant needs without exclusionary assumptions.",
+      "Partially implemented": "Some exclusionary requirements remain.",
+      "Not implemented": "Substantial cultural or identity barriers lack alternatives."
+    },
+    "not_applicable_guidance": "Generally applicable; justify any genuine exclusion from scope.",
+    "recommendation_rationale": "This practice helps reduce barriers related to cultural inclusion and representation.",
+    "recommendations": {
+      "Not implemented": "Redesign exclusionary requirements.",
+      "Partially implemented": "Address remaining representation gaps.",
+      "Unknown": "Evaluate content with relevant communities."
+    },
+    "source_reference": "SDG 10.2; OECD Digital Government Policy Framework",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 24,
+    "dimension_id": 4,
+    "title": "Intersectional barriers to participation",
+    "question_text": "Does the organization identify and address situations where overlapping barriers create additional difficulties for users accessing its digital services?",
+    "guidance": "Consider interacting circumstances without requiring sensitive demographic collection.",
+    "suggested_evidence": "Community consultation and anonymized feedback.",
+    "scoring_criteria": {
+      "Implemented": "Overlapping barriers inform appropriate adaptations.",
+      "Partially implemented": "Recognition exists but adaptations are limited.",
+      "Not implemented": "Known overlapping barriers remain unaddressed."
+    },
+    "not_applicable_guidance": "Generally applicable; justify any genuine exclusion from scope.",
+    "recommendation_rationale": "This practice helps reduce barriers related to intersectional barriers to participation.",
+    "recommendations": {
+      "Not implemented": "Incorporate intersectional analysis and adaptations.",
+      "Partially implemented": "Address gaps in intersectional practices.",
+      "Unknown": "Investigate overlapping barriers."
+    },
+    "source_reference": "UN Women and UNPRPD Intersectionality Resource Guide and Toolkit 2021; SDG 10.2",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 25,
+    "dimension_id": 5,
+    "title": "Data minimization and proportionality",
+    "question_text": "Can users access the service without disclosing personal information beyond what is necessary for legitimate service delivery?",
+    "guidance": "Consider mandatory fields and sensitive information.",
+    "suggested_evidence": "Forms and data inventories.",
+    "scoring_criteria": {
+      "Implemented": "Collection is limited to justified requirements.",
+      "Partially implemented": "Some disproportionate requirements remain.",
+      "Not implemented": "Unnecessary disclosure is mandatory."
+    },
+    "not_applicable_guidance": "No personal information is collected.",
+    "recommendation_rationale": "This practice helps reduce barriers related to data minimization and proportionality.",
+    "recommendations": {
+      "Not implemented": "Remove unnecessary mandatory requests.",
+      "Partially implemented": "Reduce disproportionate collection.",
+      "Unknown": "Assess necessity of collected information."
+    },
+    "source_reference": "GDPR 5(1)(c); PIPEDA 4.4",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 26,
+    "dimension_id": 5,
+    "title": "Privacy transparency and understanding",
+    "question_text": "Can users understand what personal information is collected, why it is needed and how it will be used before providing it?",
+    "guidance": "Consider accessible notices, sharing and retention.",
+    "suggested_evidence": "Privacy notices and disclosures.",
+    "scoring_criteria": {
+      "Implemented": "Relevant information is understandable and available before disclosure.",
+      "Partially implemented": "Important details are unclear or inaccessible.",
+      "Not implemented": "Disclosure is required without sufficient information."
+    },
+    "not_applicable_guidance": "No personal information is processed.",
+    "recommendation_rationale": "This practice helps reduce barriers related to privacy transparency and understanding.",
+    "recommendations": {
+      "Not implemented": "Establish accessible privacy disclosures.",
+      "Partially implemented": "Improve privacy disclosures.",
+      "Unknown": "Review information provided before disclosure."
+    },
+    "source_reference": "GDPR 12–14; PIPEDA 4.8",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 27,
+    "dimension_id": 5,
+    "title": "Meaningful consent and user control",
+    "question_text": "Does the organization provide meaningful choices over optional uses of personal information without unnecessarily restricting access to services?",
+    "guidance": "Distinguish necessary processing from optional uses.",
+    "suggested_evidence": "Consent forms and privacy controls.",
+    "scoring_criteria": {
+      "Implemented": "Optional uses are distinct and choices meaningful.",
+      "Partially implemented": "Bundled permissions or confusing controls remain.",
+      "Not implemented": "Unnecessary uses are mandatory."
+    },
+    "not_applicable_guidance": "No optional or consent-based processing occurs.",
+    "recommendation_rationale": "This practice helps reduce barriers related to meaningful consent and user control.",
+    "recommendations": {
+      "Not implemented": "Separate optional uses from service requirements.",
+      "Partially implemented": "Remove restrictive privacy controls.",
+      "Unknown": "Investigate consent and optional uses."
+    },
+    "source_reference": "GDPR 4(11), 7; PIPEDA 4.3",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 28,
+    "dimension_id": 5,
+    "title": "Proportionate identity verification",
+    "question_text": "Does the organization limit identity verification requirements to what is necessary for service delivery and provide reasonable alternatives where appropriate?",
+    "guidance": "Consider ID, biometrics and proportionality.",
+    "suggested_evidence": "Verification procedures and risk assessments.",
+    "scoring_criteria": {
+      "Implemented": "Verification is justified and proportionate with appropriate alternatives.",
+      "Partially implemented": "Some requirements are unnecessarily restrictive.",
+      "Not implemented": "Disproportionate verification creates substantial barriers."
+    },
+    "not_applicable_guidance": "No identity verification is required.",
+    "recommendation_rationale": "This practice helps reduce barriers related to proportionate identity verification.",
+    "recommendations": {
+      "Not implemented": "Replace disproportionate requirements.",
+      "Partially implemented": "Improve verification alternatives.",
+      "Unknown": "Assess verification necessity and proportionality."
+    },
+    "source_reference": "GDPR 5(1)(c); World Bank Principles on Identification",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 29,
+    "dimension_id": 5,
+    "title": "Contextual privacy and personal safety",
+    "question_text": "Does the digital service protect users' privacy in circumstances where they cannot safely or privately access technology?",
+    "guidance": "Consider shared devices, monitored communications and unwanted disclosure.",
+    "suggested_evidence": "Notification settings and anonymized feedback.",
+    "scoring_criteria": {
+      "Implemented": "Relevant contextual risks have appropriate safeguards.",
+      "Partially implemented": "Foreseeable contextual risks remain insufficiently addressed.",
+      "Not implemented": "Known risks expose users to avoidable disclosure or safety risks."
+    },
+    "not_applicable_guidance": "No interactions or communications could expose personal information or sensitive activities.",
+    "recommendation_rationale": "This practice helps reduce barriers related to contextual privacy and personal safety.",
+    "recommendations": {
+      "Not implemented": "Establish safeguards and safer participation options.",
+      "Partially implemented": "Address remaining contextual privacy risks.",
+      "Unknown": "Investigate contextual privacy risks."
+    },
+    "source_reference": "GDPR 25, 32; NNEDV Safety Net Project",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 30,
+    "dimension_id": 5,
+    "title": "Responsible data handling and protection",
+    "question_text": "Does the organization protect personal information throughout its collection, storage, use, sharing and disposal?",
+    "guidance": "Consider access controls, retention and incident response.",
+    "suggested_evidence": "Security and retention procedures.",
+    "scoring_criteria": {
+      "Implemented": "Safeguards cover the lifecycle and reflect risks.",
+      "Partially implemented": "Gaps remain in handling practices.",
+      "Not implemented": "Inadequate safeguards create substantial privacy risks."
+    },
+    "not_applicable_guidance": "No personal information is processed.",
+    "recommendation_rationale": "This practice helps reduce barriers related to responsible data handling and protection.",
+    "recommendations": {
+      "Not implemented": "Establish lifecycle safeguards.",
+      "Partially implemented": "Address data handling gaps.",
+      "Unknown": "Evaluate existing safeguards."
+    },
+    "source_reference": "GDPR 5(1)(e), 5(1)(f), 32; PIPEDA 4.5, 4.7",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 31,
+    "dimension_id": 6,
+    "title": "Organizational responsibility and commitment",
+    "question_text": "Has the organization established clear responsibility for digital inclusion within its governance and operational practices?",
+    "guidance": "Consider proportionate responsibilities, resources and leadership.",
+    "suggested_evidence": "Policies and staff responsibilities.",
+    "scoring_criteria": {
+      "Implemented": "Responsibilities are clear and appropriately supported.",
+      "Partially implemented": "Commitments exist but implementation is inconsistent.",
+      "Not implemented": "Responsibilities are absent and known needs unaddressed."
+    },
+    "not_applicable_guidance": "Generally applicable; justify any genuine exclusion from scope.",
+    "recommendation_rationale": "This practice helps reduce barriers related to organizational responsibility and commitment.",
+    "recommendations": {
+      "Not implemented": "Establish clear responsibilities and support.",
+      "Partially implemented": "Strengthen existing responsibilities.",
+      "Unknown": "Identify commitments and resources."
+    },
+    "source_reference": "OECD Digital Government Policy Framework; CRPD Article 9",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 32,
+    "dimension_id": 6,
+    "title": "Participatory and community-informed design",
+    "question_text": "Does the organization meaningfully involve people who experience digital exclusion in the design and evaluation of its digital services?",
+    "guidance": "Consider whether community contributions influence decisions.",
+    "suggested_evidence": "Consultation records and resulting changes.",
+    "scoring_criteria": {
+      "Implemented": "Relevant communities participate and influence decisions.",
+      "Partially implemented": "Engagement has limited influence or consistency.",
+      "Not implemented": "Decisions lack meaningful affected-community engagement."
+    },
+    "not_applicable_guidance": "Generally applicable; justify any genuine exclusion from scope.",
+    "recommendation_rationale": "This practice helps reduce barriers related to participatory and community-informed design.",
+    "recommendations": {
+      "Not implemented": "Establish meaningful participation opportunities.",
+      "Partially implemented": "Improve engagement influence and accessibility.",
+      "Unknown": "Investigate community participation."
+    },
+    "source_reference": "CRPD Article 4(3); OECD Digital Government Policy Framework; Intersectionality Toolkit",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 33,
+    "dimension_id": 6,
+    "title": "Inclusive technology procurement and change management",
+    "question_text": "Does the organization consider digital inclusion when selecting, purchasing, developing or updating technologies used to deliver its services?",
+    "guidance": "Consider vendors, migrations and pre-deployment risks.",
+    "suggested_evidence": "Procurement criteria and testing records.",
+    "scoring_criteria": {
+      "Implemented": "Inclusion informs decisions before implementation.",
+      "Partially implemented": "Requirements are applied inconsistently.",
+      "Not implemented": "Decisions disregard foreseeable exclusion risks."
+    },
+    "not_applicable_guidance": "The organization has no meaningful control or influence over technology decisions.",
+    "recommendation_rationale": "This practice helps reduce barriers related to inclusive technology procurement and change management.",
+    "recommendations": {
+      "Not implemented": "Incorporate inclusion into technology decisions.",
+      "Partially implemented": "Address procurement gaps.",
+      "Unknown": "Review technology decision processes."
+    },
+    "source_reference": "W3C Accessibility Maturity Model; EN 301 549",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 34,
+    "dimension_id": 6,
+    "title": "Accessible feedback, complaints and remediation",
+    "question_text": "Can users report digital inclusion barriers and receive an appropriate response without encountering additional barriers?",
+    "guidance": "Consider accessible reporting and meaningful remediation.",
+    "suggested_evidence": "Feedback channels and anonymized issue logs.",
+    "scoring_criteria": {
+      "Implemented": "Reporting is accessible and issues appropriately addressed.",
+      "Partially implemented": "Reporting or remediation is inconsistent.",
+      "Not implemented": "Meaningful reporting is absent or known complaints unaddressed."
+    },
+    "not_applicable_guidance": "Generally applicable; justify any genuine exclusion from scope.",
+    "recommendation_rationale": "This practice helps reduce barriers related to accessible feedback, complaints and remediation.",
+    "recommendations": {
+      "Not implemented": "Establish accessible reporting mechanisms.",
+      "Partially implemented": "Improve reporting and remediation.",
+      "Unknown": "Investigate feedback and response processes."
+    },
+    "source_reference": "W3C Accessibility Maturity Model; OECD Digital Government Policy Framework",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 35,
+    "dimension_id": 6,
+    "title": "Monitoring digital inclusion outcomes",
+    "question_text": "Does the organization evaluate whether its digital services provide equitable opportunities for participation and identify where exclusion persists?",
+    "guidance": "Consider completion, abandonment and privacy-preserving evaluation.",
+    "suggested_evidence": "Evaluation reports and anonymized statistics.",
+    "scoring_criteria": {
+      "Implemented": "Evidence identifies participation gaps and informs decisions.",
+      "Partially implemented": "Evaluation mainly measures activity or offers limited insight.",
+      "Not implemented": "Inclusion outcomes are not meaningfully evaluated."
+    },
+    "not_applicable_guidance": "Generally applicable; justify any genuine exclusion from scope.",
+    "recommendation_rationale": "This practice helps reduce barriers related to monitoring digital inclusion outcomes.",
+    "recommendations": {
+      "Not implemented": "Establish privacy-preserving inclusion evaluation.",
+      "Partially implemented": "Expand evaluation to identify gaps.",
+      "Unknown": "Investigate available participation evidence."
+    },
+    "source_reference": "SDG 10; ITU UMC; OECD Digital Government Policy Framework",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  },
+  {
+    "question_id": 36,
+    "dimension_id": 6,
+    "title": "Continuous improvement and institutional learning",
+    "question_text": "Does the organization regularly review and improve its digital inclusion practices in response to evidence, changing technologies and evolving user needs?",
+    "guidance": "Consider periodic reviews, learning and follow-up.",
+    "suggested_evidence": "Improvement plans and follow-up findings.",
+    "scoring_criteria": {
+      "Implemented": "Appropriate reviews lead to improvements and follow-up.",
+      "Partially implemented": "Reviews are irregular or lack follow-up.",
+      "Not implemented": "No meaningful improvement process exists and barriers persist."
+    },
+    "not_applicable_guidance": "Generally applicable; justify any genuine exclusion from scope.",
+    "recommendation_rationale": "This practice helps reduce barriers related to continuous improvement and institutional learning.",
+    "recommendations": {
+      "Not implemented": "Establish ongoing review and improvement.",
+      "Partially implemented": "Strengthen reviews and follow-up.",
+      "Unknown": "Investigate how findings inform improvements."
+    },
+    "source_reference": "W3C Accessibility Maturity Model; OECD Digital Government Policy Framework",
+    "diva_extension": "DIVA-specific organizational assessment adaptation; not an official source scoring criterion."
+  }
+]
