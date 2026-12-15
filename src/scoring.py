@@ -23,7 +23,10 @@ FINDING_CLASSIFICATIONS = {
 def score_response(response_value):
     """Return the score for an individual response."""
 
-    if response_value not in RESPONSE_SCORES:
+    if (
+        not isinstance(response_value, str)
+        or response_value not in RESPONSE_SCORES
+    ):
         raise ValueError(f"Invalid response: {response_value}")
 
     return RESPONSE_SCORES[response_value]
@@ -32,7 +35,10 @@ def score_response(response_value):
 def classify_response(response_value):
     """Classify the finding associated with a response."""
 
-    if response_value not in FINDING_CLASSIFICATIONS:
+    if (
+        not isinstance(response_value, str)
+        or response_value not in FINDING_CLASSIFICATIONS
+    ):
         raise ValueError(f"Invalid response: {response_value}")
 
     return FINDING_CLASSIFICATIONS[response_value]
