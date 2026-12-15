@@ -124,3 +124,76 @@ def test_demonstration_scenario():
         assert results[dimension_id]["coverage"] == (
             pytest.approx(coverage)
         )
+
+
+@pytest.mark.parametrize(
+    "response, expected",
+    [
+        ("Implemented", "No barrier identified for this item"),
+        ("Partially implemented", "Improvement opportunity"),
+        ("Not implemented", "Identified barrier"),
+        ("Unknown", "Further investigation required"),
+        ("Not applicable", "Outside assessment scope")
+    ]
+)
+def test_all_finding_classifications(response, expected):
+    assert classify_response(response) == expected
+
+
+def test_invalid_finding_classification():
+    with pytest.raises(ValueError):
+        classify_response("Invalid")
+
+
+def test_partially_implemented_dimension():
+    result = calculate_dimension_result(
+        ["Partially implemented"] * 6
+    )
+
+    assert result["dimension_score"] == 50.0
+    assert result["coverage"] == 100.0
+
+
+def test_empty_dimension():
+    result = calculate_dimension_result([])
+
+    assert result["dimension_score"] is None
+    assert result["coverage"] is None
+    assert result["earned_points"] == 0
+    assert result["maximum_points"] == 0
+
+
+def test_dimension_result_counts():
+    result = calculate_dimension_result([
+        "Implemented",
+        "Implemented",
+        "Partially implemented",
+        "Not implemented",
+        "Unknown",
+        "Not applicable"
+    ])
+
+    assert result["earned_points"] == 5
+    assert result["maximum_points"] == 8
+    assert result["applicable_count"] == 5
+    assert result["scored_count"] == 4
+    assert result["unknown_count"] == 1
+    assert result["not_applicable_count"] == 1
+
+
+@pytest.mark.parametrize(
+    "invalid_response",
+    [None, 42, [], {}]
+)
+def test_invalid_response_types(invalid_response):
+    with pytest.raises(ValueError):
+        score_response(invalid_response)
+
+
+@pytest.mark.parametrize(
+    "invalid_response",
+    [None, 42, [], {}]
+)
+def test_invalid_classification_types(invalid_response):
+    with pytest.raises(ValueError):
+        classify_response(invalid_response)

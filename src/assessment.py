@@ -14,6 +14,11 @@ from recommendations import (
 )
 
 
+MAX_ORGANIZATION_LENGTH = 200
+MAX_SERVICE_LENGTH = 200
+MAX_EVIDENCE_LENGTH = 5000
+
+
 def initialize_system():
     """Initialize the database and assessment framework."""
 
@@ -35,6 +40,16 @@ def validate_assessment(
 
     if not isinstance(service_name, str) or not service_name.strip():
         raise ValueError("Service name is required.")
+
+    if len(organization_name) > MAX_ORGANIZATION_LENGTH:
+        raise ValueError(
+            "Organization name must not exceed 200 characters."
+        )
+
+    if len(service_name) > MAX_SERVICE_LENGTH:
+        raise ValueError(
+            "Service name must not exceed 200 characters."
+        )
 
     if disclosure_acknowledged is not True:
         raise ValueError(
@@ -71,6 +86,12 @@ def validate_assessment(
         if not isinstance(evidence, str):
             raise ValueError(
                 f"Evidence for Q{question_id:02d} must be text."
+            )
+
+        if len(evidence) > MAX_EVIDENCE_LENGTH:
+            raise ValueError(
+                f"Evidence for Q{question_id:02d} must not "
+                "exceed 5000 characters."
             )
 
         if response_value == "Not applicable" and not evidence.strip():
