@@ -1,3 +1,10 @@
+from assessment import (
+    MAX_ORGANIZATION_LENGTH,
+    MAX_SERVICE_LENGTH,
+    MAX_EVIDENCE_LENGTH
+)
+
+
 
 import streamlit as st
 import pandas as pd
@@ -296,12 +303,14 @@ def show_assessment():
         organization_name = st.text_input(
             "Organization name",
             placeholder="Enter a fictional organization name",
+            max_chars=MAX_ORGANIZATION_LENGTH,
             key="assessment_form_organization"
         )
 
         service_name = st.text_input(
             "Digital service being assessed",
             placeholder="e.g. Online program registration",
+            max_chars=MAX_SERVICE_LENGTH,
             key="assessment_form_service"
         )
 
@@ -427,6 +436,7 @@ def show_assessment():
                         evidence = st.text_area(
                             f"Evidence or justification "
                             f"for Q{question_id:02d}",
+                            max_chars=MAX_EVIDENCE_LENGTH,
                             placeholder=(
                                 "Describe supporting evidence, "
                                 "observations or relevant context."
