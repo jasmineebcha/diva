@@ -498,6 +498,8 @@ def show_assessment():
             )
 
             st.session_state.assessment_submitted = assessment_id
+            st.session_state["pending_navigation"] = "Assessment results"
+            st.session_state["pending_result_id"] = assessment_id
 
             st.rerun()
 
@@ -532,10 +534,17 @@ def show_results():
         for item in assessments
     }
 
+    pending_id = st.session_state.pop("pending_result_id", None)
+
+    if pending_id in assessment_options:
+        st.session_state["selected_result_id"] = pending_id
+        st.success("Assessment completed and saved successfully.")
+
     assessment_id = st.selectbox(
         "Select a completed assessment",
         options=list(assessment_options.keys()),
-        format_func=lambda value: assessment_options[value]
+        format_func=lambda value: assessment_options[value],
+        key="selected_result_id"
     )
 
     result = get_assessment(assessment_id)
@@ -963,6 +972,12 @@ def show_results():
 
 
 
+if "pending_navigation" in st.session_state:
+    st.session_state["navigation"] = st.session_state.pop(
+        "pending_navigation"
+    )
+
+
 with st.sidebar:
 
     st.title("DIVA")
@@ -972,7 +987,7 @@ with st.sidebar:
     )
 
     st.caption(
-        f"Research prototype | v{FRAMEWORK_VERSION}"
+        f"Research prototype | Framework v{FRAMEWORK_VERSION}"
     )
 
     st.divider()
@@ -983,7 +998,8 @@ with st.sidebar:
             "Home",
             "New assessment",
             "Assessment results"
-        ]
+        ],
+        key="navigation"
     )
 
     st.divider()
