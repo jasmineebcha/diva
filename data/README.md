@@ -1,49 +1,51 @@
-# DIVA Demonstration Data
+# DIVA Data Documentation
 
-Version: 0.1
-Status: Planned
+Framework version: 0.1
 
-## 1. Purpose
-
-This directory will contain fictional assessment data used to demonstrate and test DIVA.
-
-## 2. Demonstration Scenario
-
-The prototype will assess a fictional nonprofit organization that provides online program registration.
-
-The scenario will examine organizational practices across all six digital inclusion dimensions.
-
-Example assessment conditions include:
-
-- Online registration with limited alternative options.
-- Digital services requiring reliable internet access.
-- Limited visibility of available user support.
-- Inconsistent documentation of inclusive practices.
-- Unnecessary collection of personal information.
-- Limited processes for reviewing digital inclusion barriers.
-
-## 3. Planned Data Files
+## Data Files
 
 | File | Purpose |
 |---|---|
-| assessment_questions.json | Structured assessment questions and framework definitions |
-| sample_assessment.json | Fictional organizational assessment responses |
-| expected_results.json | Manually calculated results for scoring verification |
+| question_bank_v0.1.json | 36 assessment questions, scoring criteria, recommendation rules and source references |
+| schema.sql | SQLite database schema and integrity constraints |
+| diva.db | Locally generated assessment database |
 
-## 4. Data Handling Rules
+The fictional demonstration scenario is defined in
+src/demo_scenario.py.
 
-- All demonstration data must be fictional.
-- No real organizational records or personal identifiers may be included.
-- Sample responses must cover all defined response categories.
-- Test data must include incomplete responses and insufficient evidence scenarios.
-- Generated SQLite databases must remain outside version control.
+## Database Initialization
 
-## 5. Limitations
+The application initializes the SQLite database automatically
+at startup. Foreign key enforcement is enabled for each
+database connection.
 
-Fictional data supports functional testing and scoring verification but cannot establish the framework's validity across real organizations.
+The database contains six tables:
 
-Future validation would require appropriate ethical safeguards and consultation with organizations and service users.
+- dimensions
+- questions
+- assessments
+- responses
+- dimension_results
+- recommendations
 
-## 6. Development Status
+## Data Protection
 
-Demonstration datasets will be developed alongside the assessment framework and scoring implementation.
+- Use fictional organizational information only.
+- Do not enter personal, confidential or sensitive information.
+- Generated SQLite databases are excluded from Git.
+- SQL queries use parameterized inputs.
+- Assessment records are saved within a transaction.
+
+For local macOS deployment, restrict database access after
+initialization using:
+
+    chmod 600 data/diva.db
+
+## Limitations
+
+Fictional data supports functional testing and scoring
+verification but cannot establish the framework's validity
+across real organizations.
+
+Future validation requires appropriate ethical safeguards
+and consultation with organizations and service users.

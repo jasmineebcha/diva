@@ -316,3 +316,122 @@ def test_evidence_length(length):
         validate_assessment(
             DEMO_ORGANIZATION, DEMO_SERVICE, True, responses
         )
+
+
+def test_complete_dimension_accuracy(temporary_database):
+    assessment_id = submit_assessment(
+        DEMO_ORGANIZATION,
+        DEMO_SERVICE,
+        True,
+        get_demo_responses()
+    )
+
+    result = get_assessment(assessment_id)
+
+    expected = {
+        1: (25.0, 80.0),
+        2: (75.0, 100.0),
+        3: (66.67, 100.0),
+        4: (40.0, 83.33),
+        5: (37.5, 80.0),
+        6: (33.33, 100.0)
+    }
+
+    assert len(result["dimension_results"]) == 6
+
+    for item in result["dimension_results"]:
+        score, coverage = expected[item["dimension_id"]]
+
+        assert item["dimension_score"] == pytest.approx(score)
+        assert item["coverage"] == pytest.approx(coverage)
+
+
+def test_complete_response_persistence(temporary_database):
+    original = get_demo_responses()
+
+    assessment_id = submit_assessment(
+        DEMO_ORGANIZATION,
+        DEMO_SERVICE,
+        True,
+        original
+    )
+
+    result = get_assessment(assessment_id)
+
+    assert len(result["responses"]) == len(original)
+
+    for item in result["responses"]:
+        expected = original[item["question_id"]]
+
+        assert item["response_value"] == expected["response_value"]
+        assert item["evidence"] == expected.get("evidence", "").strip()
+
+
+def test_transaction_rollback(temporary_database):
+    import sqlite3
+
+    connection = database.get_connection(temporary_database)
+
+    try:
+        connection.execute("""
+            CREATE TRIGGER simulate_failure
+            BEFORE INSERT ON recommendations
+            BEGIN
+                SELECT RAISE(ABORT, 'Simulated database failure');
+            END;
+        """)
+        connection.commit()
+    finally:
+        connection.close()
+
+    with pytest.raises(sqlite3.IntegrityError):
+        submit_assessment(
+            DEMO_ORGANIZATION,
+            DEMO_SERVICE,
+            True,
+            get_demo_responses()
+        )
+
+    connection = database.get_connection(temporary_database)
+
+    try:
+        for table in (
+            "assessments",
+            "responses",
+            "dimension_results",
+            "recommendations"
+        ):
+            count = connection.execute(
+                f"SELECT COUNT(*) FROM {table}"
+            ).fetchone()[0]
+
+            assert count == 0
+    finally:
+        connection.close()
+
+
+def test_sql_injection_resistance(temporary_database):
+    payload = "Test'; DROP TABLE assessments; --"
+
+    assessment_id = submit_assessment(
+        payload,
+        DEMO_SERVICE,
+        True,
+        get_demo_responses()
+    )
+
+    result = get_assessment(assessment_id)
+
+    assert result["assessment"]["organization_name"] == payload
+
+    assert set(database.verify_database(temporary_database)) == {
+        "dimensions",
+        "questions",
+        "assessments",
+        "responses",
+        "dimension_results",
+        "recommendations"
+    }
+
+    assert len(result["responses"]) == 36
+    assert len(list_assessments()) == 1
