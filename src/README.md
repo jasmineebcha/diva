@@ -1,22 +1,32 @@
-# Source Code
+# DIVA Source Code
 
-This directory will contain the Python source code for DIVA.
-
-## Planned Modules
+## Implemented Modules
 
 | File | Responsibility |
 |---|---|
-| app.py | Streamlit user interface and navigation |
-| assessment.py | Assessment questions and response management |
-| validation.py | Input validation and data protection |
-| scoring.py | Scoring calculations and evidence classification |
-| recommendations.py | Risk identification and recommendations |
-| database.py | SQLite database operations |
+| app.py | Streamlit interface, navigation, assessment forms and results |
+| assessment.py | Input validation, assessment coordination and record management |
+| assessment_framework.py | Assessment dimension definitions and initialization |
+| database.py | SQLite connections, schema initialization and verification |
+| demo_scenario.py | Fictional nonprofit assessment scenario |
+| question_bank.py | Question definitions and framework data management |
+| recommendations.py | Rule-based findings and recommendations |
+| scoring.py | Response scoring, dimension scores and coverage calculations |
 
 ## Architecture
 
-DIVA follows a layered architecture that separates the presentation, application logic, and data persistence layers.
+DIVA uses a layered architecture.
+
+- Presentation layer: Streamlit interface.
+- Application layer: validation, scoring and recommendation logic.
+- Persistence layer: SQLite database operations.
+
+The assessment module coordinates communication between
+the application logic and persistence layers.
 
 ## Development Status
 
-Module implementation is scheduled to begin in Unit 4. The current milestone focuses on system requirements and detailed design.
+Unit 6: Full system integration and performance evaluation.
+
+All eight source modules have been implemented.
+The automated regression suite contains 70 passing tests.
