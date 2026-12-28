@@ -1,53 +1,82 @@
-# DIVA Testing Plan
+# DIVA Testing Plan and Verification
 
-Version: 0.1
-Status: Planned
+Framework version: 0.1
+Milestone: Unit 7
+Status: Implemented and evaluated
 
 ## 1. Testing Objectives
 
-Testing will verify that DIVA meets its functional and non-functional requirements using fictional assessment data.
+Verify functional and non-functional requirements using
+fictional assessment data and isolated test databases.
 
-## 2. Planned Test Cases
+## 2. Requirements Traceability
 
-| Test ID | Test Description | Expected Result | Requirement |
+| Test ID | Test Description | Requirement | Status |
 |---|---|---|---|
-| TC-01 | Submit without disclosure acknowledgement | Submission prevented | FR-01 |
-| TC-02 | Load assessment framework | All six dimensions displayed | FR-02 |
-| TC-03 | Submit valid responses and evidence | Responses captured correctly | FR-03 |
-| TC-04 | Submit invalid or excessive input | Input rejected with feedback | FR-04 |
-| TC-05 | Compare calculated and manual scores | 100% agreement | FR-05 |
-| TC-06 | Process unknown responses | Information gaps distinguished from barriers | FR-06 |
-| TC-07 | Process identified barriers | Corresponding recommendations generated | FR-07 |
-| TC-08 | Save and retrieve assessment | All records retrieved accurately | FR-08 |
-| TC-09 | Display completed assessment | Scores, coverage, findings, and limitations displayed | FR-09 |
-| TC-10 | Measure result generation time | Results generated within two seconds | NFR-01 |
-| TC-11 | Navigate interface using keyboard | Core assessment workflow accessible | NFR-02 |
-| TC-12 | Simulate database transaction failure | No partially saved assessment | NFR-03 |
-| TC-13 | Add assessment question | No changes to unrelated modules | NFR-04 |
-| TC-14 | Submit SQL injection input | Database integrity preserved | NFR-05 |
-| TC-15 | Review stored assessment data | No personal identifiers collected | NFR-06 |
-| TC-16 | Test scoring independently | Scoring operates without the user interface | NFR-07 |
-| TC-17 | Trace results to assessment responses | Scoring rationale remains explainable | NFR-08 |
-| TC-18 | Compare equivalent practices with different documentation formats | Equivalent implementation scores | FR-06 |
+| TC-01 | Submit without disclosure acknowledgement | FR-01 | Pass for submission |
+| TC-02 | Load assessment framework | FR-02 | Pass |
+| TC-03 | Submit valid responses and evidence | FR-03 | Pass |
+| TC-04 | Submit invalid or excessive input | FR-04 | Pass |
+| TC-05 | Compare calculated and expected scores | FR-05 | Pass |
+| TC-06 | Process unknown responses | FR-06 | Pass |
+| TC-07 | Process identified barriers | FR-07 | Pass |
+| TC-08 | Save and retrieve assessment | FR-08 | Pass |
+| TC-09 | Display completed assessment | FR-09 | Pass |
+| TC-10 | Measure result generation time | NFR-01 | Pass for backend processing |
+| TC-11 | Navigate interface using keyboard | NFR-02 | Pass within tested scope |
+| TC-12 | Simulate database transaction failure | NFR-03 | Pass |
+| TC-13 | Extend assessment question count | NFR-04 | Deferred |
+| TC-14 | Submit SQL injection input | NFR-05 | Pass within tested scope |
+| TC-15 | Review stored fictional assessment data | NFR-06 | Pass within tested scope |
+| TC-16 | Test scoring independently | NFR-07 | Pass |
+| TC-17 | Trace results to assessment responses | NFR-08 | Pass |
+| TC-18 | Compare equivalent practices with different evidence formats | FR-06 | Not separately verified |
 
-## 3. Testing Methods
+## 3. Implemented Test Files
 
-- Automated unit testing using pytest.
-- Integration testing of application and database modules.
-- Manual accessibility and usability checks.
-- Security and input validation testing.
-- Comparison against manually calculated assessment results.
+| File | Tests | Purpose |
+|---|---:|---|
+| test_assessment.py | 29 | Validation, persistence, transaction rollback and injection resistance |
+| test_scoring.py | 31 | Scoring, classification, coverage and boundary conditions |
+| test_recommendations.py | 10 | Rule-based recommendation generation |
+| test_system.py | 6 | Automated application workflows and requirements-based acceptance checks |
 
-## 4. Planned Test Files
+The complete regression suite contains 76 tests.
 
-- test_validation.py
-- test_scoring.py
-- test_recommendations.py
-- test_database.py
-- test_integration.py
+## 4. Testing Methods
 
-## 5. Testing Status
+- Automated unit and integration testing using pytest.
+- Automated system testing using Streamlit AppTest.
+- Developer-led requirements-based acceptance checks.
+- Repeated backend performance benchmarking.
+- Manual keyboard accessibility and colour contrast checks.
+- Input validation and database security checks.
 
-Test implementation and execution will take place during subsequent development milestones.
+## 5. Execution
 
-No test results are claimed at this stage.
+Run all automated tests:
+
+    python -m pytest
+
+Run the dedicated system tests:
+
+    python -m pytest tests/test_system.py -v
+
+## 6. Unit 7 Results
+
+All six system tests passed.
+All 76 regression tests passed.
+
+Thirty benchmark runs completed within the backend
+processing target, with 100% agreement across the
+tested score, coverage and response persistence values.
+
+See docs/system-test-report.md for detailed results.
+
+## 7. Limitations
+
+Testing uses fictional data and local execution.
+
+Independent user acceptance, empirical framework
+validation, real-browser automation and comprehensive
+accessibility and security audits remain future work.
