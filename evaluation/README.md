@@ -5,11 +5,12 @@
 | File | Purpose |
 |---|---|
 | benchmark.py | Repeatable assessment processing benchmark |
-| performance_results.csv | Original 30-run benchmark measurements |
+| performance_results.csv | Original Unit 6 benchmark measurements |
+| unit7_performance_results.csv | Unit 7 performance regression measurements |
 | visualize.py | Performance visualization script |
 | performance_chart.html | Interactive performance chart |
 
-## Quantitative Evaluation
+## Unit 6 Quantitative Evaluation
 
 The benchmark uses a fictional nonprofit assessment
 containing 36 questions across six dimensions.
@@ -32,6 +33,30 @@ and record retrieval using an isolated SQLite database.
 | Coverage calculation accuracy | 180/180 |
 | Response persistence accuracy | 1080/1080 |
 | Final automated regression tests | 70/70 |
+
+## Unit 7 Performance Regression Evaluation
+
+The original benchmark was repeated against an isolated
+copy of the unchanged application source.
+
+| Metric | Result |
+|---|---:|
+| Assessment runs | 30 |
+| Mean latency | 6.755 ms |
+| Median latency | 6.532 ms |
+| Minimum latency | 5.952 ms |
+| Maximum latency | 8.924 ms |
+| Standard deviation | 0.705 ms |
+| Runs within threshold | 30/30 |
+| Dimension score accuracy | 180/180 |
+| Coverage calculation accuracy | 180/180 |
+| Response persistence accuracy | 1080/1080 |
+| Automated system tests | 6/6 |
+| Final automated regression tests | 76/76 |
+
+Original Unit 6 measurements remain unchanged.
+
+See ../docs/system-test-report.md for detailed findings.
 
 ## Qualitative Evaluation
 

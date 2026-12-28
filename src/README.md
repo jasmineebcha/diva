@@ -26,7 +26,7 @@ the application logic and persistence layers.
 
 ## Development Status
 
-Unit 6: Full system integration and performance evaluation.
+Unit 7: System testing, maintenance planning and documentation.
 
 All eight source modules have been implemented.
-The automated regression suite contains 70 passing tests.
+The automated regression suite contains 76 passing tests.

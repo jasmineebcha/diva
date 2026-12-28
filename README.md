@@ -42,10 +42,11 @@ Git and GitHub.
 
 ## System Evaluation
 
-- 70 passing automated tests.
+- 76 passing automated tests, including six system tests.
 - 100% calculation accuracy across tested benchmark cases.
 - 100% response persistence accuracy across benchmark runs.
-- Mean backend processing latency of 7.067 ms.
+- Mean backend processing latency of 6.755 ms in Unit 7.
+- Original Unit 6 benchmark: 7.067 ms.
 - Manual keyboard accessibility and colour contrast checks.
 
 ## Documentation
@@ -54,6 +55,10 @@ Git and GitHub.
 - [Source Code](src/README.md)
 - [Data Documentation](data/README.md)
 - [System Evaluation](evaluation/README.md)
+- [System Test Report](docs/system-test-report.md)
+- [Maintenance Plan](docs/maintenance-plan.md)
+- [Requirements Verification](docs/requirements-verification.md)
+- [Testing Documentation](tests/README.md)
 - [Assessment Framework](docs/assessment-framework.md)
 - [System Requirements](docs/requirements.md)
 - [System Architecture](design/architecture.md)
@@ -80,6 +85,6 @@ Do not enter personal, confidential or sensitive information.
 
 ## Project Status
 
-Unit 6: Full system integration and performance evaluation.
+Unit 7: System testing, maintenance planning and documentation.
 
 Assessment framework version: 0.1

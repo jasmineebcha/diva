@@ -1,6 +1,6 @@
 # DIVA Requirements Verification
 
-Milestone: Unit 6
+Milestone: Unit 7
 Framework version: 0.1
 
 ## Functional Requirements
@@ -9,13 +9,13 @@ Framework version: 0.1
 |---|---|---|
 | FR-01 | Partial | Acknowledgement enforced before submission, not before response entry |
 | FR-02 | Pass | Six dimensions and 36 questions displayed |
-| FR-03 | Pass | Structured responses and evidence captured |
+| FR-03 | Pass | Structured responses and evidence verified in ST-05 |
 | FR-04 | Pass | Automated input validation tests |
 | FR-05 | Pass | 180/180 benchmark dimension scores correct |
 | FR-06 | Pass | Unknown responses distinguished from barriers |
 | FR-07 | Pass | Rule-based recommendation tests |
-| FR-08 | Pass | 1080/1080 benchmark responses retrieved correctly |
-| FR-09 | Pass | Results dashboard manually verified |
+| FR-08 | Pass | 1080/1080 Unit 7 benchmark responses retrieved correctly; ST-05 and ST-06 passed |
+| FR-09 | Pass | Results dashboard manually verified; automatic navigation and retrieval verified in ST-05 and ST-06 |
 
 ## Non-Functional Requirements
 
